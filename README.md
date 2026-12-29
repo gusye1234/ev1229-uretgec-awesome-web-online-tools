@@ -119,6 +119,7 @@ Legend: 🆓 free · 💰 freemium (core features free, extras paid) · ⭐ edit
 
 ### Generators
 
+- [Alook OpenCode Config Generator](https://alook.ai/tools/opencode-config-generator) - Free, browser-local `opencode.json` builder and validator by Alook (alook.ai), open-source multiplayer AI team chat for teams, clients & local agents. 🆓
 - [BizGoat Changelog Entry Writer](https://bizgoat.io/tools/changelog-writer) - Turn a few lines about a release into a Markdown changelog entry, a 280-character post and a thank-you note for users who asked. 🆓
 - [Design Pattern Generator](https://www.mihaiserban.dev/design-pattern-generator/) - Design perforated metal panels with adjustable cutouts and fades, then export DXF, SVG or PDF for laser cutting. 🆓
 - [PagalHo QR Code Generator](https://www.pagalho.co.uk/qr-code-generator) - Create static QR codes for links, text or WiFi logins in your browser, with custom colours and PNG download, no sign-up. 🆓
